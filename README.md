@@ -102,7 +102,7 @@ If you find this repository helpful, consider giving it a ⭐!
 
 ---
 
-
+![Status](https://img.shields.io/badge/status-in%20progress-yellow) This repository is a work in progress.
 
 ### MIT License
 Copyright (c) 2026 Aparna S Pophale
