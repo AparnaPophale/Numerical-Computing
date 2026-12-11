@@ -81,7 +81,7 @@ This repository is primarily inspired by:
 
 Book:
 https://link.springer.com/book/10.1007/979-8-8688-0413-7
-
+![Status](https://img.shields.io/badge/status-in%20progress-yellow)
 ---
 
 ## 🎓 Who This Repository Is For
@@ -102,7 +102,6 @@ If you find this repository helpful, consider giving it a ⭐!
 
 ---
 
-![Status](https://img.shields.io/badge/status-in%20progress-yellow) This repository is a work in progress.
 
 ### MIT License
 Copyright (c) 2026 Aparna S Pophale
