@@ -49,6 +49,11 @@ Matrix_Multiplication/
 │   ├── ai_api_performance_dashboard.png
 │   ├── benchmark_scaling.png
 │   └── institutional_costs.png
+├
+|── tests/
+│   └── __init__.py    
+|   └── test.py        # NEW
+|
 ├── LICENSE
 ├── README.md
 ├── dashboard.py
@@ -131,6 +136,12 @@ Launch the Jupyter notebook:
 
 ```bash
 jupyter notebook matrix_multiplication_benchmark.ipynb
+```
+
+### Run Tests
+
+```bash
+python -m unittest discover -s tests -p "test.py" -v
 ```
 
 The notebook will:
