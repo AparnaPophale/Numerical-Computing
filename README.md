@@ -21,6 +21,7 @@ This repository is designed to:
 * **Matplotlib** — Data visualization
 * **Seaborn** — Statistical data visualization
 * **Jupyter Notebook** — Interactive development
+* **Streamlit Community Cloud** - Deploying and sharing Python data apps 
 
 ---
 
@@ -28,9 +29,9 @@ This repository is designed to:
 
 ### Linear Algebra
 
-* Matrix multiplication ✅
+* Matrix multiplication 
 * Matrix decomposition
-* Eigenvalues & Eigenvectors
+* Eigenvalues & Eigenvectors 
 * Linear systems
 * Vector spaces
 
@@ -59,17 +60,9 @@ This repository is designed to:
 ### Data Science Foundations
 
 * Feature engineering
-* Dimensionality reduction
+* Dimensionality reduction 
 * Machine learning mathematics
 * Numerical algorithms behind ML
-
----
-
-## ✅ Projects
-
-| Project                       | Status      |
-| ----------------------------- | ----------- |
-| Matrix Multiplication         | ✅ Completed |
 
 ---
 
