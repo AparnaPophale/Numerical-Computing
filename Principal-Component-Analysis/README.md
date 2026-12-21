@@ -54,7 +54,7 @@ The generator models three latent traits—engagement, assessment, and consisten
 The notebook uses relative paths from the `notebooks/` directory.
 
 ```text
-Principal Component Analysis/
+Principal-Component-Analysis/
 ├── data/
 │   └── learning_analytics_data.csv
 ├── notebooks/
