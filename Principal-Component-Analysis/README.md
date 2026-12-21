@@ -146,7 +146,7 @@ The application is hosted on Streamlit Community Cloud.
 
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](YOUR_DEPLOYED_APP_URL)
 
-[Launch the Learning Analytics PCA Dashboard](YOUR_DEPLOYED_APP_URL)
+[Launch the Learning Analytics PCA Dashboard](https://numerical-computing-pca-sb7rqseqkbqsecqbwrgjtp.streamlit.app/)
 
 ## Interpretation and Limitations
 
